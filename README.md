@@ -15,3 +15,4 @@ Edit the HTML and push to `main`; Pages republishes within a minute.
 - `archerpro/privacy-policy/`: the Archer Pro (pro.thearchers) privacy policy, the URL given to Google Play
 - `archerpro/terms/`: the Archer Pro terms of service, the URL given to Google Play (trader declaration)
 - `buzz/privacy-policy/`: the Buzz (com.appcraftstudio.buzz) privacy policy, the URL given to Google Play
+- `pdfcraft-mac/privacy-policy/`: the PdfCraft desktop (com.pdfcraft.desktop) privacy policy, the URL given to the Mac App Store; same text as `src/renderer/privacy.html` in Desktop-app-pdfcraft
