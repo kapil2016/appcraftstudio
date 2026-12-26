@@ -11,6 +11,7 @@ Edit the HTML and push to `main`; Pages republishes within a minute.
 - `rozana/delete-account/`: the account-deletion page Google Play asks for
 - `orbit3d/privacy-policy/`: the Orbit 3D (com.appcraftstudio.orbit3d) privacy policy, the URL given to Google Play
 - `naamjap/privacy-policy/`: the Naam Jap (com.japnaamcounter) privacy policy, the URL given to Google Play
+- `naamjap/terms/`: the Naam Jap terms of service, the URL given to Google Play (trader declaration)
 - `archerpro/privacy-policy/`: the Archer Pro (pro.thearchers) privacy policy, the URL given to Google Play
 - `archerpro/terms/`: the Archer Pro terms of service, the URL given to Google Play (trader declaration)
 - `buzz/privacy-policy/`: the Buzz (com.appcraftstudio.buzz) privacy policy, the URL given to Google Play
